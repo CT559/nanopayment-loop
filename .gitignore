@@ -1,0 +1,51 @@
+# ╔══════════════════════════════════════════════════════════╗
+# ║  ⚠️  TUYỆT ĐỐI KHÔNG XÓA CÁC DÒNG BẢO MẬT NÀY  ⚠️     ║
+# ╚══════════════════════════════════════════════════════════╝
+
+# ── Bảo mật: Private Keys & Secrets ──────────────────────
+.secrets/
+*.secrets
+*.key
+*.pem
+*.pfx
+*.p12
+nanopay_keys.txt
+*_keys.txt
+*_key.txt
+*.privkey
+
+# ── Environment files ─────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Node.js ───────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Build output ──────────────────────────────────────────
+dist/
+build/
+*.js.map
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
